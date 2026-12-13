@@ -37,13 +37,14 @@ tests:
         - django >=2.2
     script:
       - pylint --version
+      - pip check
   - python:
       imports:
         - pylint_django
         - pylint_django.augmentations
         - pylint_django.checkers
         - pylint_django.transforms
-      pip_check: true
+      pip_check: false
       python_version:
         - ${{ python_min }}.*
         - "*"
