@@ -26,6 +26,8 @@ requirements:
     - python >=${{ python_min }}
     - pylint >=3.0,<5
     - pylint-plugin-utils >=0.8
+  run_constraints:
+    - django >=2.2
 
 tests:
   - python:
