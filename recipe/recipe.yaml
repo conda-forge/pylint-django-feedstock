@@ -30,6 +30,13 @@ requirements:
     - django >=2.2
 
 tests:
+  - requirements:
+      run:
+        - python ${{ python_min }}.*
+        - pip
+        - django >=2.2
+    script:
+      - pylint --version
   - python:
       imports:
         - pylint_django
@@ -40,13 +47,6 @@ tests:
       python_version:
         - ${{ python_min }}.*
         - "*"
-  - requirements:
-      run:
-        - python ${{ python_min }}.*
-        - pip
-        - django >=2.2
-    script:
-      - pylint --version
 
 about:
   homepage: https://github.com/pylint-dev/pylint-django
